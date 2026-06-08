@@ -1,7 +1,10 @@
 {
-  "verified": [
-    "1325971328934609030",
-    "987654321098765432"
-  ],
-  "BKP-6262": null
+  "1325971328934609030": {
+    "verified": true,
+    "botToken": "MTUxMzQ0ODc5OTg3MDM4NjE5Ng.GHFPur.o45AVF60ZjOAK1uH34HCul1Du6DhyRm3RiuhTg"
+  },
+  "123456789012345678": {
+    "verified": false,
+    "botToken": null
+  }
 }
